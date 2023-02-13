@@ -1,4 +1,10 @@
 
+Ops201d6
+
+Justin Dotson
+
+02-13-23
+
 Windows Security Center
 Below you will find some reading materials and some additional resources that support today’s topic and the upcoming lecture.
 
