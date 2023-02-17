@@ -1,4 +1,4 @@
-Ops201d6 Reading 8
+Ops201d6 Reading 9
 
 Justin Dotson
 
@@ -14,10 +14,5 @@ Resources:
 
 
 
-    This was another reading that shows the hidden, sometimes "Magical" like powers of a technology user that is just under the surface of computer systems we use everyday. With registry you can customize cool menu items, delete unwanted selections and settings, or just frack your computer all to heck by changing settings that were never meant to be touched by other than SysOp Demi-gods. 
+When it comes down to it, SOPs are your road map for a consistent and effeciently run operation. It helps keep everyone on the same page and moving foward in the right direction when written effectively. The linked site made sure to mention that the most important considerations to accomplish this are to make sure it is "Readable, Consumable, Understandable, Actionable, and Measurable."  Even with a well written one in place, efforts must be made to maintain its relevance in the organization or people will not follow the SOP as intended and consequences will eventually follow. As boring and tedious as they are , everyone should endeavor to do their best to be patient and adhere to or petition to change them if Irrelevant for the benefit of everyone it involves.
 
-    After reading the article and looking up some of the Hacks, I am convinced that there are likely whole volumes of books dedicated to how to really manipulate the database known as Registry. I look forward to really seeing what I can do with it for customizing in the future.
-
-Event Viewer
-
-    Great way to get additional information to track down bugs or crashes or system setup incompatibilites. Of course helps with security logs too. Records many system events you may never of known happened if you hadn't looked at the logs.
